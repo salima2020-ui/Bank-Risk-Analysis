@@ -941,7 +941,6 @@ WHERE t.transaction_type IN ('withdrawal', 'internal_transfer')
 GROUP BY c.customer_id, c.first_name, c.last_name, a.account_id, a.balance order by total_withdrawn desc;
 
 SELECT 
-    -- Customer & Branch
     c.customer_id,
     c.first_name || ' ' || c.last_name AS customer_name,
     c.pin_code,
@@ -1042,3 +1041,5 @@ SELECT
     status AS transaction_status,
     transaction_date
 FROM transaction;
+
+
